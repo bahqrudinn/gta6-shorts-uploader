@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — GTA 6 Shorts Uploader</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  .meta { color: #555; font-size: 14px; }
+  a { color: #0b57d0; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  footer { margin-top: 48px; color: #555; font-size: 14px; border-top: 1px solid #ddd; padding-top: 16px; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — GTA 6 Shorts Uploader</h1>
+<p class="meta">Effective date: 6 December 2026 &nbsp;|&nbsp; Last updated: 6 December 2026<br>
+App: <strong>GTA 6 Shorts Uploader</strong> &nbsp;|&nbsp; Developer / operator: ahmbahqarudin@gmail.com (individual, Indonesia)<br>
+Google Cloud project: skilful-orb-516321-e1</p>
+
+<h2>1. What this app is</h2>
+<p>GTA 6 Shorts Uploader is a small, personal, single-user desktop tool. It is a Python
+script that uploads short video clips (GTA 6 gameplay clips, 15–60 seconds) to the
+owner's own YouTube channel, <strong>GTA 6 Shorts</strong> (@GTA6Shorts-o3h), using the
+official YouTube Data API v3. The app is used only by its owner. It is not offered to
+the public, it has no other users, and it has no website account system.</p>
+
+<h2>2. Information the app accesses through Google</h2>
+<p>When the owner authorises the app with their Google account, the app requests a
+single OAuth scope:</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/youtube.upload</code> — "Manage your YouTube
+  videos". This scope is used only to upload video files, together with their title,
+  description and tags, to the owner's own YouTube channel via the
+  <code>videos.insert</code> endpoint.</li>
+</ul>
+<p>The app does <strong>not</strong> access, read, or store any of the following: watch
+history, subscriptions, playlists, comments, likes, channel analytics, Gmail, Google
+Drive, Google Calendar, contacts, or any other Google service. The app does not
+request any other Google OAuth scope.</p>
+
+<h2>3. How the information is used</h2>
+<p>The authorised access is used for one purpose only: uploading videos that the owner
+created to the owner's own YouTube channel, at the owner's direction (currently up to
+five short clips per day). The video file, title, description and tags are all supplied
+by the owner. No Google user data is used for advertising, analytics, profiling, or
+for training any AI model.</p>
+
+<h2>4. Storage and security</h2>
+<p>There is no server component and no cloud database. The OAuth access token and
+refresh token issued by Google are stored only on the owner's own computer, in a local
+file (<code>~/.youtube-api/token.json</code>, file permissions restricted to the owner),
+and are sent only to Google's OAuth and YouTube API endpoints when uploading. The
+tokens are never sent to, or stored on, any third-party server. The client secret is
+likewise stored only locally on the owner's computer.</p>
+
+<h2>5. Sharing with third parties</h2>
+<p>We do <strong>not</strong> share, sell, rent, or otherwise disclose any Google user
+data to any third party. The only recipient of data is Google itself, through its
+official YouTube Data API, for the upload the owner requested.</p>
+
+<h2>6. Data retention and deletion</h2>
+<ul>
+  <li>OAuth tokens are kept only while the owner continues to use the app. They are
+  deleted when the owner deletes the local token file or revokes the app's access.</li>
+  <li>Uploaded videos remain on the owner's YouTube channel under the owner's control
+  and can be deleted at any time from YouTube Studio.</li>
+  <li>If the owner revokes the app's access, the app can no longer read or use any
+  Google data, and any locally stored tokens are deleted within 7 days of the
+  revocation.</li>
+</ul>
+
+<h2>7. Your choices — revoking access</h2>
+<p>The owner can revoke the app's access at any time from the Google account permissions
+page: <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>
+— find "GTA 6 Shorts Uploader" and choose "Remove Access". After revocation the app
+immediately loses the ability to upload, and its stored tokens stop working.</p>
+
+<h2>8. Children's privacy</h2>
+<p>This app is a personal tool for the adult owner of the channel. It is not directed
+at children, and it does not collect information from children.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, the "Last updated" date above will be revised. Because the
+app has only one user (its owner), material changes are also noted by the owner
+directly.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy or the app can be sent to:
+<a href="mailto:ahmbahqarudin@gmail.com">ahmbahqarudin@gmail.com</a>.</p>
+
+<footer>
+  GTA 6 Shorts Uploader — personal uploader for the @GTA6Shorts-o3h YouTube channel.
+  This app uses the YouTube Data API v3 and complies with the
+  <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services Terms of Service</a>
+  and the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>.
+</footer>
+</body>
+</html>
